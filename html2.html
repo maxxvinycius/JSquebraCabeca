@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css2.css">
+</head>
+
+
+<body>
+    <div class="container">
+        
+        <h1 id="titulo">AULA SOBRE DOM </h1>
+        <button id="botao">clique</button>
+        <hr>
+        <ul>
+            <li class="primeira">O DOM (Document Object Model) é uma forma de o navegador organizar e representar todo o
+                conteúdo de uma
+                página HTML. Ele funciona como uma estrutura em árvore, onde cada elemento da página (como títulos,
+                parágrafos, imagens e botões) vira um “nó” que pode ser acessado.
+
+
+            </li>
+
+
+            
+            <button id="botao2">clique</button>
+
+
+        </ul>
+    </div>
+
+
+    
+
+<script>
+    const titulo = document.getElementById("titulo");
+    titulo.innerText = "AULA SOBRE DOM"
+
+    const botao = document.getElementById("botao");
+    botao.addEventListener("click", function () {
+        titulo.classList.toggle("titulo2");
+        titulo.textContent = "AULA SOBRE JAVA SCRIPT"
+    });
+
+   const primeira = document.querySelector(".primeira");
+   primeira.innerText = "O DOM (Document Object Model) é uma forma de o navegador organizar e representar todo o conteúdo de uma página HTML. Ele funciona como uma estrutura em árvore, onde cada elemento da página (como títulos, parágrafos, imagens e botões) vira um “nó” que pode ser acessado."
+
+   const botao2 = document.getElementById("botao2");
+    botao2.addEventListener("click", function () {
+        primeira.classList.toggle("primeira-destaque"); 
+     primeira.textContent = "O JavaScript é uma linguagem de programação usada para deixar os sites interativos e dinâmicos. Enquanto o HTML estrutura a página e o CSS define o visual, o JavaScript permite criar ações, como responder a cliques, validar formulários, mudar conteúdos na tela e controlar comportamentos da página."
+    
+
+    
+   });
+
+
+    
+</script>
+
+</body>
+<script src="js/script.js"></script>
+
+</html>
+

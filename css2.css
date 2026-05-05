@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+
+.container {
+    width: 70%;
+}
+
+
+h1 {
+    text-align: center;
+    color: aqua;
+    margin-bottom: 20px;
+}
+
+
+li {
+    color: white;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+
+.primeira {
+    color: yellow;
+}
+
+
+.segunda {
+    color: green;
+}
+.primeira-destaque {
+    color: red;
+    font-weight: bold;
+}
+.titulo2 {
+    color: orange;
+    font-size: 24px;
+    margin-top: 30px;
+}
